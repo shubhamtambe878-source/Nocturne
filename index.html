@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NOCTURNE — Automotive Atelier</title>
+<meta name="description" content="An invitation-only atelier curating the world's most coveted machines.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Syncopate:wght@400;700&family=Space+Grotesk:wght@300;400;500&family=JetBrains+Mono:wght@300;400&family=Cormorant+Garamond:ital,wght@1,400;1,500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!-- preloader -->
+<div id="loader">
+  <div class="loader-inner">
+    <div class="loader-brand">NOCTURNE</div>
+    <div class="loader-bar"><span id="loaderFill"></span></div>
+    <div class="loader-pct mono" id="loaderPct">00</div>
+  </div>
+</div>
+
+<!-- ambient particle warp -->
+<canvas id="space"></canvas>
+
+<!-- film grain -->
+<div id="grain"></div>
+
+<!-- custom cursor -->
+<div id="cursorDot"></div>
+<div id="cursorRing"></div>
+
+<!-- nav -->
+<header id="nav">
+  <a class="brand scramble" href="#top" data-text="NOCTURNE">NOCTURNE</a>
+  <nav class="mono">
+    <a href="#collection" class="scramble" data-text="COLLECTION">COLLECTION</a>
+    <a href="#atelier" class="scramble" data-text="ATELIER">ATELIER</a>
+    <a href="#contact" class="scramble" data-text="CONTACT">CONTACT</a>
+  </nav>
+</header>
+
+<main id="top">
+
+  <!-- ============ HERO ============ -->
+  <section id="hero">
+    <div class="hero-sticky">
+      <div class="hero-copy">
+        <div class="hero-eyebrow mono">AN INVITATION-ONLY AUTOMOTIVE ATELIER · EST. MMXXVI</div>
+        <h1 class="hero-title">MACHINES<br><em>of</em> DESIRE</h1>
+        <div class="hero-sub mono">SCROLL TO ENTER THE VAULT</div>
+        <div class="scroll-cue"><span></span></div>
+      </div>
+      <figure class="hero-car" id="heroCar">
+        <img src="assets/cars/chiron.jpg" alt="Hypercar at night" draggable="false">
+        <figcaption class="mono">EXHIBIT 00 — THE NIGHT PIECE · GENEVA VAULT</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- ============ MANIFESTO ============ -->
+  <section id="atelier" class="manifesto">
+    <div class="m-label mono reveal">/ ATELIER — A QUIET OBSESSION</div>
+    <p class="m-line reveal">We do not sell cars.</p>
+    <p class="m-line reveal">We curate <span class="serif">kinetic sculpture</span> for those who collect moments, not possessions.</p>
+    <p class="m-line reveal">Five machines. Each one a thesis on speed, silence, and light.</p>
+    <div class="m-foot mono reveal">GENEVA · DUBAI · TOKYO — BY APPOINTMENT ONLY</div>
+  </section>
+
+  <!-- ============ COLLECTION SPINE ============ -->
+  <section id="collection">
+    <div class="col-head">
+      <div class="mono reveal">/ THE COLLECTION — MMXXVI</div>
+      <h2 class="reveal">FIVE EXHIBITS.<br>ONE OBSESSION.</h2>
+      <div class="col-hint mono reveal">— SELECT AN EXHIBIT TO OPEN ITS DOSSIER —</div>
+    </div>
+
+    <div class="spine-wrap" id="spineWrap">
+      <div class="spine"><span class="spine-fill" id="spineFill"></span></div>
+
+      <!-- 01 -->
+      <article class="exhibit left" data-exhibit>
+        <div class="node"></div>
+        <div class="card" tabindex="0">
+          <div class="card-img"><img src="assets/cars/hyperion.jpg" alt="Silver hypercar" loading="lazy" draggable="false"></div>
+          <div class="card-meta">
+            <span class="idx mono">EXHIBIT 01</span>
+            <h3 class="scramble" data-text="HYPERION GT">HYPERION GT</h3>
+            <p class="serif tag">The silver apex.</p>
+            <span class="open-cue mono">+ OPEN DOSSIER</span>
+          </div>
+          <div class="dossier">
+            <p>Born in a wind tunnel and finished by hand, the Hyperion GT is the atelier's study in velocity made visible. Liquid-silver coachwork stretched over a carbon heart — sixteen cylinders breathing through quad turbines, engineered to make 400 km/h feel like a held breath.</p>
+            <div class="specs mono"><span>8.0L W16 QUAD-TURBO</span><span>1,600 PS</span><span>1 OF 99 WORLDWIDE</span></div>
+          </div>
+        </div>
+      </article>
+
+      <!-- 02 -->
+      <article class="exhibit right" data-exhibit>
+        <div class="node"></div>
+        <div class="card" tabindex="0">
+          <div class="card-img"><img src="assets/cars/vision.jpg" alt="Matte black grand tourer in Monaco" loading="lazy" draggable="false"></div>
+          <div class="card-meta">
+            <span class="idx mono">EXHIBIT 02</span>
+            <h3 class="scramble" data-text="VISION NOIR">VISION NOIR</h3>
+            <p class="serif tag">The future, dressed in shadow.</p>
+            <span class="open-cue mono">+ OPEN DOSSIER</span>
+          </div>
+          <div class="dossier">
+            <p>A concept that escaped the show stand. Matte obsidian skin that drinks the light, a cockpit that reads your pulse, and a silhouette drawn for cities that don't exist yet. Photographed at rest in Monaco — the only place quiet enough to hear it think.</p>
+            <div class="specs mono"><span>NEURAL COCKPIT</span><span>ELECTRIC QUAD-MOTOR</span><span>CONCEPT — NOT FOR SALE</span></div>
+          </div>
+        </div>
+      </article>
+
+      <!-- 03 -->
+      <article class="exhibit left" data-exhibit>
+        <div class="node"></div>
+        <div class="card" tabindex="0">
+          <div class="card-img"><img src="assets/cars/phantom.jpg" alt="Black luxury sedan at dusk" loading="lazy" draggable="false"></div>
+          <div class="card-meta">
+            <span class="idx mono">EXHIBIT 03</span>
+            <h3 class="scramble" data-text="PHANTOM ESTATE">PHANTOM ESTATE</h3>
+            <p class="serif tag">Silence as a statement.</p>
+            <span class="open-cue mono">+ OPEN DOSSIER</span>
+          </div>
+          <div class="dossier">
+            <p>The dark limousine of the collection. Twelve cylinders you will never hear, a starlight canopy stitched by hand over 17 nights, and rear doors that close like a secret. It does not arrive anywhere — it simply appears.</p>
+            <div class="specs mono"><span>6.75L V12 WHISPER</span><span>STARLIGHT CANOPY</span><span>BESPOKE COMMISSION</span></div>
+          </div>
+        </div>
+      </article>
+
+      <!-- 04 -->
+      <article class="exhibit right" data-exhibit>
+        <div class="node"></div>
+        <div class="card" tabindex="0">
+          <div class="card-img"><img src="assets/cars/tempesta.jpg" alt="Orange V12 supercar in a dark forest" loading="lazy" draggable="false"></div>
+          <div class="card-meta">
+            <span class="idx mono">EXHIBIT 04</span>
+            <h3 class="scramble" data-text="TEMPESTA V12">TEMPESTA V12</h3>
+            <p class="serif tag">Thunder, in arancio.</p>
+            <span class="open-cue mono">+ OPEN DOSSIER</span>
+          </div>
+          <div class="dossier">
+            <p>The loud one. A naturally-aspirated V12 wrapped in razor-cut arancio carbon, photographed deep in a black forest because daylight never suited it. 770 cavalli with no turbochargers, no apologies, and no intention of being subtle.</p>
+            <div class="specs mono"><span>6.5L V12 — N/A</span><span>770 CV</span><span>CARBON MONOCOQUE</span></div>
+          </div>
+        </div>
+      </article>
+
+      <!-- 05 -->
+      <article class="exhibit left" data-exhibit>
+        <div class="node"></div>
+        <div class="card" tabindex="0">
+          <div class="card-img"><img src="assets/cars/executive.jpg" alt="Silver executive coupe at dusk" loading="lazy" draggable="false"></div>
+          <div class="card-meta">
+            <span class="idx mono">EXHIBIT 05</span>
+            <h3 class="scramble" data-text="EXECUTIVE i">EXECUTIVE i</h3>
+            <p class="serif tag">Quiet authority.</p>
+            <span class="open-cue mono">+ OPEN DOSSIER</span>
+          </div>
+          <div class="dossier">
+            <p>The daily instrument. Electric, exact, and dressed in gunmetal dusk — the machine for the collector who signs deals before sunrise. Halo lamps like a signature, torque like a verdict, and a cabin tuned to the frequency of focus.</p>
+            <div class="specs mono"><span>DUAL-MOTOR ELECTRIC</span><span>601 HP</span><span>EXECUTIVE CLASS</span></div>
+          </div>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- ============ NUMBERS ============ -->
+  <section id="numbers">
+    <div class="num reveal"><span class="n mono" data-count="5">0</span><span class="l mono">MARQUES CURATED</span></div>
+    <div class="num reveal"><span class="n mono" data-count="24">0</span><span class="l mono">MONTHS OF WAITLIST</span></div>
+    <div class="num reveal"><span class="n mono" data-count="99">0</span><span class="l mono">UNITS, WORLDWIDE</span></div>
+    <div class="num reveal"><span class="n mono" data-count="1">0</span><span class="l mono">OWNER PER MACHINE</span></div>
+  </section>
+
+  <!-- ============ CTA / FOOTER ============ -->
+  <section id="contact">
+    <div class="cta-label mono reveal">/ CONTACT — THE VAULT OPENS FOR FEW</div>
+    <a class="cta reveal" href="mailto:vault@nocturne.example">
+      <span class="cta-line">REQUEST A</span>
+      <span class="cta-line">PRIVATE <em>VIEWING</em></span>
+    </a>
+    <footer>
+      <div class="mono">NOCTURNE ATELIER — GENEVA · DUBAI · TOKYO</div>
+      <div class="mono dim">© MMXXVI NOCTURNE. ALL MACHINES REMAIN DREAMS UNTIL DRIVEN.</div>
+    </footer>
+  </section>
+
+</main>
+
+<script src="https://unpkg.com/lenis@1.1.18/dist/lenis.min.js"></script>
+<script src="main.js"></script>
+</body>
+</html>
